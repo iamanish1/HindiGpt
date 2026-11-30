@@ -1,0 +1,19 @@
+﻿# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large local data, tokenized binaries, and checkpoints
+artifacts/
+*.pt
+*.bin
+*.model
+*.vocab
+
+# Notebooks & environment secrets
+.ipynb_checkpoints/
+.env
+wandb/
